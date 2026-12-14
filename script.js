@@ -173,22 +173,12 @@
     const valid = Object.keys(fields).map(validateField).every(Boolean);
     if (!valid) return;
 
-    const btn = form.querySelector('button[type="submit"]');
-    btn.disabled = true;
-    btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending…';
-
-    setTimeout(() => {
-      form.reset();
-      Object.keys(fields).forEach(key => {
-        fields[key].el.classList.remove('error');
-        fields[key].err.textContent = '';
-      });
-      btn.disabled = false;
-      btn.innerHTML = 'Send Message <i class="fas fa-paper-plane"></i>';
-      success.classList.add('show');
-
-      setTimeout(() => success.classList.remove('show'), 5000);
-    }, 1200);
+    // No backend on this static site: hand the message to the visitor's email app
+    const subject = encodeURIComponent(`Portfolio enquiry from ${fields.name.el.value.trim()}`);
+    const body = encodeURIComponent(`${fields.message.el.value.trim()}\n\n${fields.name.el.value.trim()}\n${fields.email.el.value.trim()}`);
+    window.location.href = `mailto:kavya1051@iitg.ac.in?subject=${subject}&body=${body}`;
+    success.classList.add('show');
+    setTimeout(() => success.classList.remove('show'), 8000);
   });
 })();
 
