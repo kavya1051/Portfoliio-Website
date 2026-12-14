@@ -540,6 +540,13 @@ section { padding: 7rem 0; }
   gap: 1.75rem;
 }
 
+.project-group {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.4rem;
+  margin: 0 0 1.25rem;
+}
+.projects-grid + .project-group { margin-top: 3.5rem; }
+
 .project-card {
   background: var(--white);
   border: 1px solid var(--border);
@@ -557,6 +564,7 @@ section { padding: 7rem 0; }
 
 .project-card-wide { grid-column: span 2; flex-direction: row; }
 .project-card-wide .project-img { min-width: 280px; }
+.project-card-wide .project-img-placeholder { height: 100%; }
 
 .project-img { position: relative; }
 .project-img-placeholder {
@@ -728,7 +736,7 @@ section { padding: 7rem 0; }
 /* ── ACHIEVEMENTS ── */
 .achievements-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 1.75rem;
 }
 .ach-card {
@@ -956,6 +964,7 @@ footer {
 
 /* ── RESPONSIVE ── */
 @media (max-width: 1024px) {
+  .achievements-grid { grid-template-columns: repeat(2, 1fr); }
   #hero { padding: 9rem 4vw 5rem; }
   .about-grid { gap: 3rem; }
   .skills-grid { grid-template-columns: 1fr; }
