@@ -7,6 +7,11 @@
   <link rel="stylesheet" href="style.css" />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"/>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<style>
+    ul.tl-desc { list-style: disc; padding-left: 1.2rem; }
+    ul.tl-desc li + li { margin-top: 0.35rem; }
+    ul.tl-desc li::marker { color: var(--red); }
+  </style>
 </head>
 <body>
 
@@ -33,9 +38,9 @@
     <div class="hero-content">
       <div class="hero-badge">IIT Guwahati · CSE · 2026</div>
       <h1 class="hero-name">Kavya<br/><span class="outline-text">Bansal</span></h1>
-      <p class="hero-tagline">Developer · Designer · Creator</p>
+      <p class="hero-tagline">Software Developer · Designer · Creator</p>
       <div class="hero-stats">
-        <div class="stat"><span class="stat-num">8.05</span><span class="stat-label">CGPA</span></div>
+        <div class="stat"><span class="stat-num">7.8</span><span class="stat-label">CGPA</span></div>
         <div class="stat-div"></div>
         <div class="stat"><span class="stat-num">2210</span><span class="stat-label">JEE Advanced Rank</span></div>
         <div class="stat-div"></div>
@@ -70,16 +75,16 @@
       <div class="section-label">01 — About</div>
       <div class="about-grid">
         <div class="about-text">
-          <h2 class="section-heading">Who I Am</h2>
-          <p>I'm Kavya Bansal, a B.Tech Computer Science student at <strong>Indian Institute of Technology, Guwahati</strong>. I build things — websites, designs, experiences — with a sharp eye for detail and a love for creative problem-solving.</p>
-          <p>My world lives at the intersection of code and design: from crafting intuitive product concepts to designing posters that turn heads. I thrive on projects that demand both technical depth and visual imagination.</p>
-          <p>Outside the classroom, I wear many hats — event manager, deputy coordinator, senior executive, and contributor to open-source programs. I believe great work emerges when curiosity meets execution.</p>
+          <h2 class="section-heading">Profile</h2>
+          <p>I am a B.Tech student in Computer Science and Engineering at the <strong>Indian Institute of Technology, Guwahati</strong>. My work spans software development, applied machine learning, hardware design, and product and visual design.</p>
+          <p>My recent projects include AI-based navigation for GNSS-denied environments, an FPGA-based order matching engine, and a machine learning pipeline for solar flare forecasting. I bring the same attention to detail to interface and graphic design.</p>
+          <p>Alongside my studies, I hold roles across student organisations at IIT Guwahati and have contributed to open source through GirlScript Summer of Code.</p>
           <div class="education-cards">
             <div class="edu-card">
               <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
               <div>
                 <div class="edu-title">B.Tech — Computer Science</div>
-                <div class="edu-sub">IIT Guwahati · 2026–Present · CGPA 8.05</div>
+                <div class="edu-sub">IIT Guwahati · 2026–Present · CGPA 7.8</div>
               </div>
             </div>
             <div class="edu-card">
@@ -107,9 +112,10 @@
               <div class="ac-row"><i class="fab fa-linkedin"></i><span>linkedin.com/in/kavya-bansal-446</span></div>
               <div class="ac-divider"></div>
               <div class="ac-interests">
+                <span class="tag">Machine Learning</span>
                 <span class="tag">UI/UX Design</span>
-                <span class="tag">Web Dev</span>
-                <span class="tag">Product Mgmt</span>
+                <span class="tag">Web Development</span>
+                <span class="tag">Product Management</span>
                 <span class="tag">Consulting</span>
                 <span class="tag">Video Editing</span>
                 <span class="tag">Open Source</span>
@@ -125,7 +131,7 @@
   <section id="skills" class="section-red">
     <div class="container">
       <div class="section-label light">02 — Skills</div>
-      <h2 class="section-heading light">What I Work With</h2>
+      <h2 class="section-heading light">Technical and Professional Skills</h2>
       <div class="skills-grid">
         <div class="skill-group">
           <div class="skill-group-title"><i class="fas fa-code"></i> Programming</div>
@@ -134,20 +140,23 @@
             <span class="chip chip-solid">C++</span>
             <span class="chip chip-solid">HTML</span>
             <span class="chip chip-solid">CSS</span>
-            <span class="chip chip-solid">Prompt Eng.</span>
-            <span class="chip chip-outline">JavaScript</span>
+            <span class="chip chip-solid">Prompt Engineering</span>
+            <span class="chip chip-solid">JavaScript</span>
+            <span class="chip chip-solid">Linux</span>
             <span class="chip chip-outline">Python</span>
           </div>
         </div>
         <div class="skill-group">
           <div class="skill-group-title"><i class="fas fa-tools"></i> Technical Tools</div>
           <div class="skill-chips">
+            <span class="chip chip-outline">Machine Learning</span>
+            <span class="chip chip-solid">Web Development</span>
+            <span class="chip chip-solid">UI/UX Design</span>
             <span class="chip chip-solid">Canva</span>
             <span class="chip chip-solid">Figma</span>
             <span class="chip chip-solid">Video Editing</span>
             <span class="chip chip-solid">Audio Editing</span>
             <span class="chip chip-solid">Poster Design</span>
-            <span class="chip chip-outline">SQL</span>
           </div>
         </div>
         <div class="skill-group">
@@ -161,7 +170,13 @@
         <div class="skill-group">
           <div class="skill-group-title"><i class="fas fa-book-open"></i> Coursework</div>
           <div class="skill-chips">
+            <span class="chip chip-solid">C Programming</span>
             <span class="chip chip-solid">DSA</span>
+            <span class="chip chip-solid">Computer Architecture</span>
+            <span class="chip chip-solid">Probability</span>
+            <span class="chip chip-solid">Statistics</span>
+            <span class="chip chip-solid">Calculus</span>
+            <span class="chip chip-solid">Optimisation Methods</span>
             <span class="chip chip-solid">OOPS</span>
             <span class="chip chip-solid">Digital Design</span>
             <span class="chip chip-solid">Linear Algebra</span>
@@ -170,7 +185,7 @@
           </div>
         </div>
       </div>
-      <div class="skill-note">* Elementary proficiency — JavaScript, Python, SQL</div>
+      <div class="skill-note">* Outlined skills indicate elementary proficiency</div>
     </div>
   </section>
 
@@ -178,7 +193,77 @@
   <section id="projects">
     <div class="container">
       <div class="section-label">03 — Projects</div>
-      <h2 class="section-heading">Selected Work</h2>
+      <h2 class="section-heading">Featured Projects</h2>
+      <h3 class="project-group">Engineering</h3>
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <div class="project-img">
+            <div class="project-img-placeholder pi-blue">
+              <i class="fas fa-location-arrow"></i>
+            </div>
+            <div class="project-category">AI · Navigation</div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">IDR-Fusion: AI-Powered Dead Reckoning</h3>
+            <p class="project-org">Smart India Hackathon · Aug–Sept 2026</p>
+            <p class="project-desc">An inertial navigation system for continuous positioning in GNSS-denied environments. Combines LSTM-based speed estimation with UKF sensor fusion and HMM map matching to reduce drift, with ONNX export and a lightweight C++ architecture for real-time edge use.</p>
+            <div class="project-tags"><span>LSTM</span><span>UKF</span><span>HMM Map Matching</span><span>ONNX</span><span>C++</span></div>
+            <a href="https://drive.google.com/drive/folders/1SZU4h4oBhO_bGClIwuZC7wJsYw0jzJlQ?usp=sharing" class="project-link" target="_blank" rel="noopener">View Project <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img">
+            <div class="project-img-placeholder pi-dark">
+              <i class="fas fa-microchip"></i>
+            </div>
+            <div class="project-category">Hardware · FPGA</div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">FPGA Order Matching Engine</h3>
+            <p class="project-org">Hardware Lab · Sept–Nov 2026</p>
+            <p class="project-desc">A Verilog order matching engine implementing price-time priority for high-frequency trading. Features parallel sorted order books with 256 comparators, a four-stage pipeline with data forwarding for one trade per cycle, and UART-based host communication with latency monitoring.</p>
+            <div class="project-tags"><span>Verilog</span><span>FPGA</span><span>Pipelining</span><span>UART</span></div>
+            <a href="https://github.com/kavya1051/Order-Matching-Engine" class="project-link" target="_blank" rel="noopener">View Project <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img">
+            <div class="project-img-placeholder pi-red">
+              <i class="fas fa-sun"></i>
+            </div>
+            <div class="project-category">Machine Learning</div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">SoLFPRED: Solar Flare Prediction</h3>
+            <p class="project-org">Bharatiya Antariksh Hackathon · June 2026</p>
+            <p class="project-desc">A dual-track pipeline for real-time flare detection and 30-minute forecasting from X-ray data. Uses physics-informed features, a causal temporal convolutional network with a custom ASPIRE loss, and Monte Carlo Dropout with calibration for uncertainty-aware forecasts.</p>
+            <div class="project-tags"><span>TCN</span><span>Time Series</span><span>Feature Engineering</span><span>Uncertainty Estimation</span></div>
+            <a href="https://drive.google.com/drive/folders/1f-MpVGz7L1C-7BLVLcTtG0yQuJtfmBL1?usp=sharing" class="project-link" target="_blank" rel="noopener">View Project <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img">
+            <div class="project-img-placeholder pi-blue">
+              <i class="fas fa-users"></i>
+            </div>
+            <div class="project-category">Web Platform</div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Digital Platform for Alumni Interaction</h3>
+            <p class="project-org">Smart India Hackathon · Aug–Sept 2025</p>
+            <p class="project-desc">A centralised Next.js and Firebase platform for alumni engagement, with domain-verified multi-step authentication, AI-powered Talent Compass search, and modules for collaborative research and student verification.</p>
+            <div class="project-tags"><span>Next.js</span><span>Firebase</span><span>Authentication</span><span>AI Search</span></div>
+            <a href="https://drive.google.com/drive/folders/1u4khcrSTi8ugEHe0pSqB5WVJ3BWu0S3T?usp=share_link" class="project-link" target="_blank" rel="noopener">View Project <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+      </div>
+
+      <h3 class="project-group">Design</h3>
       <div class="projects-grid">
 
         <div class="project-card" data-category="Design">
@@ -191,29 +276,11 @@
           <div class="project-body">
             <h3 class="project-title">Bottle Design</h3>
             <p class="project-org">Consulting and Analytics Club · Dec 2025</p>
-            <p class="project-desc">A self-contained smart hydration bottle tackling poor hydration through behavioral design — no app dependency. Features feedback mechanisms including a slider, vibration, and self-detection to make dehydration intuitive and action-driven.</p>
+            <p class="project-desc">A self-contained smart hydration bottle that addresses poor hydration through behavioural design, without relying on an app. Slider, vibration and self-detection feedback make hydration status intuitive and prompt action.</p>
             <div class="project-tags">
               <span>Product Design</span><span>UX Research</span><span>Behavioral Design</span>
             </div>
-            <a href="https://drive.google.com/drive/folders/1JkefhrejOz9YlbuZq5ttJTLl98MjcltL?usp=share_link" class="project-link">View Project <i class="fas fa-arrow-right" target="_blank"></i></a>
-          </div>
-        </div>
-
-        <div class="project-card" data-category="Design">
-          <div class="project-img">
-            <div class="project-img-placeholder pi-red">
-              <i class="fas fa-users"></i>
-            </div>
-            <div class="project-category">UX · Storytelling</div>
-          </div>
-          <div class="project-body">
-            <h3 class="project-title">Alumni Interaction</h3>
-            <p class="project-org">Smart India Hackathon · Aug–Sept 2025</p>
-            <p class="project-desc">A one-day concept project exploring creative storytelling through design. Applied strong visual thinking — composition, pacing, and minimal elements — to convey a compelling idea with clarity under tight time constraints.</p>
-            <div class="project-tags">
-              <span>Visual Design</span><span>Storytelling</span><span>Rapid Prototyping</span>
-            </div>
-            <a href="https://drive.google.com/drive/folders/1u4khcrSTi8ugEHe0pSqB5WVJ3BWu0S3T?usp=share_link" class="project-link">View Project <i class="fas fa-arrow-right" target="_blank"></i></a>
+            <a href="https://drive.google.com/drive/folders/1JkefhrejOz9YlbuZq5ttJTLl98MjcltL?usp=share_link" class="project-link" target="_blank" rel="noopener">View Project <i class="fas fa-arrow-right"></i></a>
           </div>
         </div>
 
@@ -227,11 +294,11 @@
           <div class="project-body">
             <h3 class="project-title">Poster Design</h3>
             <p class="project-org">Coding Club · Dec 2025</p>
-            <p class="project-desc">Designed a promotional poster for a nationwide hackathon — visually communicating theme and key event details. Used illustration, typography, and color hierarchy to create an engaging tech-driven visual narrative aligned with the club's brand.</p>
+            <p class="project-desc">A promotional poster for a nationwide hackathon, using illustration, typography and colour hierarchy to communicate the theme and key event details in line with the club's brand.</p>
             <div class="project-tags">
               <span>Illustration</span><span>Typography</span><span>Branding</span>
             </div>
-            <a href="https://drive.google.com/drive/folders/1o_86ANIl_jRdnm3nbfHfyYDEwnh9uRu_?usp=share_link" class="project-link">View Project <i class="fas fa-arrow-right" target="_blank"></i></a>
+            <a href="https://drive.google.com/drive/folders/1o_86ANIl_jRdnm3nbfHfyYDEwnh9uRu_?usp=share_link" class="project-link" target="_blank" rel="noopener">View Project <i class="fas fa-arrow-right"></i></a>
           </div>
         </div>
 
@@ -245,11 +312,11 @@
           <div class="project-body">
             <h3 class="project-title">Design Portfolio</h3>
             <p class="project-org">Self Project · Sept 2025 – Ongoing</p>
-            <p class="project-desc">An evolving personal design portfolio showcasing a wide range of creative work — from digital illustrations and UI mockups to motion graphics and brand identities. Continuously updated with new experiments and client work.</p>
+            <p class="project-desc">An evolving collection of design work, including digital illustrations, UI mockups, motion graphics and brand identities, updated with new experiments and client projects.</p>
             <div class="project-tags">
               <span>UI/UX</span><span>Illustration</span><span>Motion</span><span>Brand Identity</span>
             </div>
-            <a href="https://drive.google.com/drive/folders/1Sc2AoNogm5ULOe7Yf0_Hl9CgOPBMa2Wh?usp=share_link" class="project-link">View Project <i class="fas fa-arrow-right" target="_blank"></i></a>
+            <a href="https://drive.google.com/drive/folders/1u4khcrSTi8ugEHe0pSqB5WVJ3BWu0S3T?usp=drive_link" class="project-link" target="_blank" rel="noopener">View Project <i class="fas fa-arrow-right"></i></a>
           </div>
         </div>
 
@@ -269,12 +336,15 @@
           <div class="timeline-content">
             <div class="tl-header">
               <div>
-                <div class="tl-role">Contributor</div>
+                <div class="tl-role">Contributor and Ambassador</div>
                 <div class="tl-org">GirlScript Summer of Code</div>
               </div>
-              <div class="tl-date">June 2026 – Ongoing</div>
+              <div class="tl-date">June 2026 – Aug 2026</div>
             </div>
-            <p class="tl-desc">Contributing to open-source projects as part of one of India's largest open-source programs, gaining hands-on collaborative development experience.</p>
+            <ul class="tl-desc">
+              <li>Contributed to open-source development through collaborative coding and community-driven projects.</li>
+              <li>Promoted the program, encouraged developer participation, and engaged with the open-source community.</li>
+            </ul>
           </div>
         </div>
 
@@ -288,7 +358,10 @@
               </div>
               <div class="tl-date">May 2026 – Ongoing</div>
             </div>
-            <p class="tl-desc">Planning and executing technical and cultural events for the Computer Science community at IIT Guwahati, managing logistics and cross-team coordination.</p>
+            <ul class="tl-desc">
+              <li>Organize and manage technical events, hackathons, coding competitions, and industry interactions.</li>
+              <li>Coordinate company talks, speaker engagements, event logistics, and execution to ensure seamless operations.</li>
+            </ul>
           </div>
         </div>
 
@@ -302,7 +375,10 @@
               </div>
               <div class="tl-date">Jan 2026 – Ongoing</div>
             </div>
-            <p class="tl-desc">Leading the design vertical of IIT Guwahati's Coding Club — overseeing visual identity, promotional material, and workshop design sessions.</p>
+            <ul class="tl-desc">
+              <li>Assist in organizing coding competitions, technical workshops, and programming events.</li>
+              <li>Learn and implement new technologies through hands-on projects, collaborative development, and technical initiatives.</li>
+            </ul>
           </div>
         </div>
 
@@ -311,12 +387,15 @@
           <div class="timeline-content">
             <div class="tl-header">
               <div>
-                <div class="tl-role">Associate</div>
+                <div class="tl-role">Senior Associate</div>
                 <div class="tl-org">CNA Club, IIT Guwahati</div>
               </div>
               <div class="tl-date">Jan 2026 – Ongoing</div>
             </div>
-            <p class="tl-desc">Active member of the Consulting and Analytics Club, contributing to case studies, research projects, and knowledge-sharing events.</p>
+            <ul class="tl-desc">
+              <li>Contribute to club initiatives, technical activities, and collaborative projects through planning and execution.</li>
+              <li>Explore and implement new technical concepts while collaborating with team members on practical initiatives.</li>
+            </ul>
           </div>
         </div>
 
@@ -330,7 +409,10 @@
               </div>
               <div class="tl-date">Nov 2025 – Ongoing</div>
             </div>
-            <p class="tl-desc">Driving entrepreneurship initiatives on campus — organizing startup events, guest lectures, and mentoring sessions within the E-Cell ecosystem.</p>
+            <ul class="tl-desc">
+              <li>Support entrepreneurial initiatives, startup events, and activities promoting innovation and business development.</li>
+              <li>Coordinate event operations, outreach, and student engagement across entrepreneurship-focused initiatives.</li>
+            </ul>
           </div>
         </div>
 
@@ -342,9 +424,12 @@
                 <div class="tl-role">Associate</div>
                 <div class="tl-org">Alcheringa, IIT Guwahati</div>
               </div>
-              <div class="tl-date">Dec 2025 – Ongoing</div>
+              <div class="tl-date">Dec 2025 – May 2026</div>
             </div>
-            <p class="tl-desc">Contributing to Asia's largest cultural festival organized by IIT Guwahati, supporting event planning and execution across creative verticals.</p>
+            <ul class="tl-desc">
+              <li>Contributed to the planning and execution of cultural events and activities for the annual college festival.</li>
+              <li>Coordinated event operations, team responsibilities, and participant engagement.</li>
+            </ul>
           </div>
         </div>
 
@@ -356,9 +441,12 @@
                 <div class="tl-role">City Representative</div>
                 <div class="tl-org">Technolothon, IIT Guwahati</div>
               </div>
-              <div class="tl-date">Nov 2025 – Dec 2025</div>
+              <div class="tl-date">Nov 2025 – Jan 2026</div>
             </div>
-            <p class="tl-desc">Represented the city at Technolothon, coordinating regional participation and outreach for the national-level technology competition.</p>
+            <ul class="tl-desc">
+              <li>Organized and conducted a competitive examination for 150+ students, overseeing participant coordination and examination logistics.</li>
+              <li>Managed registrations, candidate communication, and on-ground examination operations.</li>
+            </ul>
           </div>
         </div>
 
@@ -372,7 +460,10 @@
               </div>
               <div class="tl-date">March 2026 – Ongoing</div>
             </div>
-            <p class="tl-desc">Active participant in Cadence, engaging in collaborative initiatives focused on rhythmic and creative arts within IIT Guwahati.</p>
+            <ul class="tl-desc">
+              <li>Participate in the collaborative cultural and creative activities of Cadence.</li>
+              <li>Represented IIT Guwahati at Inter IIT competition.</li>
+            </ul>
           </div>
         </div>
 
@@ -384,7 +475,7 @@
   <section id="achievements" class="section-red">
     <div class="container">
       <div class="section-label light">05 — Achievements</div>
-      <h2 class="section-heading light">Milestones</h2>
+      <h2 class="section-heading light">Achievements</h2>
       <div class="achievements-grid">
         <div class="ach-card">
           <div class="ach-icon"><i class="fas fa-trophy"></i></div>
@@ -404,6 +495,12 @@
           <div class="ach-stat">Gold Medal</div>
           <div class="ach-desc">School Gold Medal for academic excellence · 2023</div>
         </div>
+        <div class="ach-card">
+          <div class="ach-icon"><i class="fas fa-spa"></i></div>
+          <div class="ach-title">Yoga (SA Course)</div>
+          <div class="ach-stat">Silver Medal</div>
+          <div class="ach-desc">Awarded among 300 students · 2026</div>
+        </div>
       </div>
     </div>
   </section>
@@ -412,8 +509,8 @@
   <section id="contact">
     <div class="container">
       <div class="section-label">06 — Contact</div>
-      <h2 class="section-heading">Let's Talk</h2>
-      <p class="contact-intro">I'm always open to new opportunities, collaborations, and conversations. Drop a message and I'll get back to you.</p>
+      <h2 class="section-heading">Contact</h2>
+      <p class="contact-intro">I welcome enquiries about internships, research and project collaborations.</p>
       <div class="contact-grid">
         <div class="contact-info">
           <div class="contact-item">
@@ -438,6 +535,13 @@
             </div>
           </div>
           <div class="contact-item">
+            <div class="ci-icon"><i class="fab fa-github"></i></div>
+            <div>
+              <div class="ci-label">GitHub</div>
+              <a href="https://github.com/kavya1051" target="_blank" rel="noopener" class="ci-value">kavya1051</a>
+            </div>
+          </div>
+          <div class="contact-item">
             <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
             <div>
               <div class="ci-label">Location</div>
@@ -458,12 +562,12 @@
           </div>
           <div class="form-group">
             <label for="message">Message</label>
-            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or opportunity..." required></textarea>
+            <textarea id="message" name="message" rows="5" placeholder="Briefly describe the opportunity or project" required></textarea>
             <span class="form-error" id="messageError"></span>
           </div>
-          <button type="submit" class="btn-primary btn-full">Send Message <i class="fas fa-paper-plane"></i></button>
+          <button type="submit" class="btn-primary btn-full">Compose Email <i class="fas fa-paper-plane"></i></button>
           <div class="form-success" id="formSuccess">
-            <i class="fas fa-check-circle"></i> Message sent successfully! I'll respond soon.
+            <i class="fas fa-check-circle"></i> Your email app should now open with the message. Please press send there.
           </div>
         </form>
       </div>
@@ -480,10 +584,11 @@
         <a href="#contact">Contact</a>
       </div>
       <div class="footer-social">
+        <a href="https://github.com/kavya1051" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
         <a href="mailto:kavya1051@iitg.ac.in" aria-label="Email"><i class="fas fa-envelope"></i></a>
         <a href="https://linkedin.com/in/kavya-bansal-446" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
       </div>
-      <div class="footer-copy">© 2025 Kavya Bansal · IIT Guwahati</div>
+      <div class="footer-copy">© 2026 Kavya Bansal · IIT Guwahati</div>
     </div>
   </footer>
 
